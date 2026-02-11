@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="gradient-background"></div>
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <main class="container">
+        <div class="card" id="mainCard">
+            <header class="title-section">
+                <h1 class="title" id="titleText"></h1>
+            </header>
+
+            <section class="message-section">
+                <p class="message" id="messageText"></p>
+                <span class="cursor" id="cursor"></span>
+            </section>
+
+            <section class="gif-section">
+                <img src="cute_cats.gif" alt="Cute romantic love animation" class="gif">
+            </section>
+
+            <section class="countdown-section">
+                <p class="countdown-label">Time until our date 💘</p>
+                <div class="countdown" id="countdown">
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="days">0</span>
+                        <span class="countdown-label-small">Days</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="hours">0</span>
+                        <span class="countdown-label-small">Hours</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="minutes">0</span>
+                        <span class="countdown-label-small">Minutes</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="seconds">0</span>
+                        <span class="countdown-label-small">Seconds</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="buttons-section" id="buttonsSection">
+                <button class="btn btn-yes" id="yesBtn">Yes ❤️</button>
+                <button class="btn btn-no" id="noBtn">No 😢</button>
+            </section>
+
+            <section class="success-section" id="successSection">
+                <h2 class="success-message" id="successMessage"></h2>
+                <img src="thank_you.gif" alt="Thank you celebration" class="gif success-gif hidden" id="successGif">
+            </section>
+
+            <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
